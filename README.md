@@ -32,9 +32,9 @@ _Fill in after the Dec 18 check: which number moved least, and what to do about 
 | Projects | Empty | Added: Task Manager REST API |
 | Skills | 6 soft skills (project management, teamwork, public speaking…) | Added 8 technical skills: Node.js, Express.js, React.js, MongoDB, MySQL, REST APIs, Odoo, User Experience Design |
 | Recommendations | None | To request from 2 people (clients or classmates) |
-| Post | | See below |
+| Post | None recently | Published Dec 11, 2026 (text below) |
 
-## Post
+## Post (published Dec 11, 2026)
 
 > Since September 2026 I'm officially a registered auto-entrepreneur, working as a freelance full-stack developer and designer. 🚀
 >

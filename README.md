@@ -4,98 +4,60 @@
 
 ## SSI comparison
 
-LinkedIn's Social Selling Index (SSI) scores a profile out of 100, in four parts worth 25 each. Check it at https://www.linkedin.com/sales/ssi while signed in.
+LinkedIn no longer gives this account access to the Social Selling Index: https://www.linkedin.com/sales/ssi shows "You do not have access to SSI. Your access to the Social Selling Index (SSI) has been discontinued." ([screenshot, Dec 11, 2026](screenshots/ssi-before.jpg))
+
+So the before/after comparison uses the numbers LinkedIn still shows on the profile itself, under **Analytics** (past 7 days) and **Activity**:
 
 | | Before (Dec 11, 2026) | After one week (Dec 18, 2026) | Change |
 |---|---|---|---|
-| Establish your professional brand (/25) | | | |
-| Find the right people (/25) | | | |
-| Engage with insights (/25) | | | |
-| Build relationships (/25) | | | |
-| **Total SSI (/100)** | | | |
-| Industry SSI rank (top %) | | | |
-| Network SSI rank (top %) | | | |
-
-Screenshots: [before](screenshots/ssi-before.png) · [after](screenshots/ssi-after.png)
+| Profile views (past 7 days) | 34 | | |
+| Post impressions (past 7 days) | 0 | | |
+| Search appearances (past 7 days) | 4 | | |
+| Followers | 619 | | |
+| Connections | 500+ | | |
 
 ### Next steps
 
-_Fill in after the second check: which part rose least, and what to do about it (see the tips below)._
+_Fill in after the Dec 18 check: which number moved least, and what to do about it (see the tips below)._
 
-## Profile checklist
+## Profile changes (Dec 11, 2026)
 
-- [ ] Professional picture: clear face, plain background, good light
-- [ ] Background banner
-- [ ] Headline
-- [ ] About / summary
-- [ ] Featured: GitHub portfolio and the deployed app
-- [ ] Experience and education
-- [ ] Projects
-- [ ] Skills (at least 5)
-- [ ] Recommendations: ask 2 people you've worked or studied with
-- [ ] Custom profile URL (already set: `raed-boumnijel`)
-- [ ] Post published
-
-## Drafts to paste into LinkedIn
-
-### Headline
-
-> Full-Stack JavaScript Developer | MERN (MongoDB, Express, React, Node.js) | REST APIs · SQL & NoSQL
-
-### About
-
-> I build full-stack web applications with JavaScript, from the database to the browser.
->
-> Recent work includes a secure Task Manager API with JWT and Google login, a MERN app deployed to the cloud with MongoDB Atlas, the same CRUD API built on both MongoDB and MySQL, and a normalized university database in SQL. I write tests for what I build, so every project can be checked without any setup.
->
-> Tech: Node.js, Express, React, MongoDB / Mongoose, MySQL, REST APIs, JWT & OAuth, Git & GitHub, cloud deployment (Azure, Render).
->
-> I'm looking for a junior full-stack or back-end role where I can keep shipping and learning. All my projects: https://github.com/raedboumm/fullstack-checkpoints
-
-### Featured
-
-1. **Link**: https://github.com/raedboumm/fullstack-checkpoints, title "All my full-stack projects"
-2. **Link**: the deployed MERN app, title "Live MERN app"
-3. **Your post** below, once published
-
-### Projects (Experience → add section → Projects)
-
-| Project | One line | Link |
+| Section | Before | After |
 |---|---|---|
-| Task Manager API | REST API with JWT and Google login, owner-only data, rate limiting and input sanitizing | https://github.com/raedboumm/task-manager-api |
-| MERN users app | React + Express + MongoDB Atlas, deployed to the cloud | https://github.com/raedboumm/mern-azure-app |
-| Products CRUD: MongoDB vs MySQL | The same API built with Mongoose and with SQL, side by side | https://github.com/raedboumm/products-crud |
-| University database | Normalized MySQL schema with constraints and queries | https://github.com/raedboumm/university-db |
+| Professional picture | Already set | Kept |
+| Headline | "software devolloper" (typo) | "Freelance Full-Stack Developer & Designer \| Node.js, Express, React, MongoDB, SQL \| Odoo Technical & Functional \| UI/UX & Branding" |
+| About / summary | Empty | Written: full-stack development, Odoo technical and functional work, brand identity design, tech list and portfolio link |
+| Featured | Empty | GitHub portfolio: [fullstack-checkpoints](https://github.com/raedboumm/fullstack-checkpoints) |
+| Experience | Earlier technical roles | Added current role: Freelance Full-Stack Developer & Designer, Self-employed (registered auto-entrepreneur), Tunis, Sep 2026 – present |
+| Projects | Empty | Added: Task Manager REST API |
+| Skills | 6 soft skills (project management, teamwork, public speaking…) | Added 8 technical skills: Node.js, Express.js, React.js, MongoDB, MySQL, REST APIs, Odoo, User Experience Design |
+| Recommendations | None | To request from 2 people (clients or classmates) |
+| Post | | See below |
 
-### Skills
+## Post
 
-Node.js · Express.js · React.js · MongoDB · Mongoose · MySQL · SQL · REST APIs · JavaScript · Git · JSON Web Token (JWT) · Microsoft Azure
-
-### Post
-
-> I just finished a full-stack JavaScript track, and I put every project in one place.
+> Since September 2026 I'm officially a registered auto-entrepreneur, working as a freelance full-stack developer and designer. 🚀
 >
-> 8 projects, from my first "Hello World" in Node.js to a MERN app running in the cloud:
+> To mark it, I put my recent full-stack work in one place: 8 projects, from my first Node.js server to a full MERN app.
 >
 > 🔹 A Task Manager API with JWT and Google login, rate limiting and input sanitizing
 > 🔹 The same CRUD API built twice, on MongoDB and on MySQL, to compare them
 > 🔹 A normalized university database in SQL
-> 🔹 A React + Express + MongoDB app deployed with MongoDB Atlas
+> 🔹 A React + Express + MongoDB app
 >
 > Biggest lesson: security and error handling take more thought than the features themselves. A route that works is easy; a route that fails safely is the real work.
 >
 > All the code is public 👇
 > https://github.com/raedboumm/fullstack-checkpoints
 >
-> What should I build next? I'm open to junior full-stack and back-end roles.
+> I build web apps, APIs, Odoo customizations and brand identities. If you need one, let's talk.
 >
-> #NodeJS #MERN #WebDevelopment #JavaScript #FullStack
+> #NodeJS #MERN #WebDevelopment #Freelance #Odoo #JavaScript
 
-## How each SSI part goes up
+## How each number goes up
 
-| Part | What raises it |
+| Number | What raises it |
 |---|---|
-| Professional brand | A complete profile (every checklist item above), posting, getting endorsements |
-| Find the right people | Searching people and companies, viewing profiles, following companies you'd like to work for |
-| Engage with insights | Posting, commenting thoughtfully on others' posts, sharing articles |
-| Build relationships | Sending personal connection requests (developers, recruiters), accepted invitations, messaging |
+| Profile views and search appearances | A complete profile with the right keywords in the headline and skills, posting regularly, skill endorsements |
+| Post impressions | Posting once or twice a week, replying to every comment in the first hour, commenting thoughtfully on others' posts |
+| Followers and connections | Personal connection requests to developers, recruiters and potential clients; sharing useful content |
